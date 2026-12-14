@@ -1,13 +1,21 @@
 # www.adamalsegard.se
+*adamalsegard.github.io*
 
-### My portfolio website
-The purpose of this website is to present myself, my coding projects (made in and out of school) and my other commitments. 
+### My personal website
+The purpose of this website is to present myself, Adam Alsegård, and what I've done previously and what I want to do in the future.
+That includes my professional work, coding projects (both from University and during my spare time) and other projects I've been part of.
 
-It will also serve as a playground for me to try out new techniques and to host different web-based projects.
+It also serves as a playground for me to host different projects and try out new techniques when I feel like it.
 
-###### The website was built with:
+The foundation of this website was built in 2015, while I was still at University and is quite outdated by now. Both in terms of technologies used and my knowledge at the time.
+
+I have several ideas on how it can be improved, but that will wait until I have the will to make a complete make-over.
+
+#### Technologies used
+* HTML, CSS, JavaScript
 * Bootstrap
 * Angular
 * Skrollr
-
-The foundation of this portfolio website is quite outdated now, as it was built in 2015, both in regards to the technologies used and my own knowledge at the time. I have a lot of ideas of how to improve it, but that will be when I feel I have the time for it. 
+* jQuery
+* Font Awesome
+* Favicon

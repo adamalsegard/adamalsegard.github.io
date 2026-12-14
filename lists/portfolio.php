@@ -16,7 +16,7 @@
     "skills": "<span class='programming'>JavaScript</span>, <span class='technique'>Atmospheric scattering</span>, <span class='programming'>GLSL</span>, <span class='technique'>Procedural methods</span>, <span class='programming'>Three.js</span>",
     "category": "WebGL, procedural methods",
     "duration": "Jan 2018",
-    "links": "<a href='./lists/TNM084.pdf' target='_blank'>Project report (English)</a><br><a href='https://github.com/adamalsegard/ProceduralAtmosphere' target='_blank'>Source code</a><br><a href='https://adamalsegard.github.io/ProceduralAtmosphere/' target='_blank'>Live demo</a>",
+    "links": "<a href='./lists/TNM084.pdf' target='_blank'>Project report (English)</a><br><a href='https://github.com/adamalsegard/ProceduralAtmosphere' target='_blank'>Source code</a><br><a href='https://adamalsegard.github.io/ProceduralAtmosphere/' target='_blank'>Live website</a>",
     "video": "<div class='embed-responsive embed-responsive-16by9'><iframe class='embed-responsive-item' src='https://www.youtube.com/embed/DxnBfEcwe6k' frameborder='0' allowfullscreen='true'></iframe></div>",
     "show": "true"
   },
@@ -181,7 +181,7 @@
   	"skills": "<span class='programming'>PHP</span>, <span class='programming'>mySQL</span>, <span class='programming'>Basic web development</span>",
     "category": "web",
     "duration": "Nov - Dec 2013",
-  	"links": "<a href='http://www.student.itn.liu.se/~adaal265/TNMK30/Projekt/Legomania-master/Legomania-master/main.php' target='_blank'>Check it out!</a><br><a href='../lists/TNMK30.pdf' target='_blank'>Project report (Swedish)</a>",
+  	"links": "<a href='http://www.student.itn.liu.se/~adaal265/TNMK30/Projekt/Legomania-master/Legomania-master/main.php' target='_blank'>Live website</a><br><a href='../lists/TNMK30.pdf' target='_blank'>Project report (Swedish)</a>",
   	"video": "<img class='img-rounded' src='../img/port-Legomania.png' alt='Screenshot Legomania website.' />",
     "show": "false"
 	},
