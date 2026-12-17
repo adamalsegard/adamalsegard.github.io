@@ -29,7 +29,13 @@ body {
   padding: clamp(20px, 5vw, 56px);
   background:
     linear-gradient(rgba(18, 30, 25, .48), rgba(18, 30, 25, .58)),
-    url("../img/bg_dot_se.JPG") center / cover no-repeat;
+    url("../img/bg_dot_se.jpg") center / cover no-repeat;
+}
+
+.family-page-com {
+  background:
+    linear-gradient(rgba(18, 30, 25, .48), rgba(18, 30, 25, .58)),
+    url("../img/bg_dot_com.jpg") center / cover no-repeat;
 }
 
 .family-shell {

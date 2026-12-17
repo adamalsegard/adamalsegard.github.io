@@ -89,7 +89,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #f4a16f; outline-offs
   color: white;
   background:
     linear-gradient(90deg, rgba(16,21,26,.88), rgba(16,21,26,.70)),
-    url("../img/bg_pic-4-1200.jpg") center 50% / cover no-repeat;
+    url("../img/bg_pic-1-1200.jpg") center 50% / cover no-repeat;
 }
 .awards-section .section-heading h2 { max-width: 660px; }
 .awards-grid { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid rgba(255,255,255,.4); }
@@ -134,7 +134,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #f4a16f; outline-offs
   padding: 82px 0;
   background:
     linear-gradient(90deg, rgba(26,48,62,.94), rgba(26,48,62,.80)),
-    url("../img/portfolio-1200.jpg") center 54% / cover no-repeat;
+    url("../img/bg_pic-4-1200.jpg") center 54% / cover no-repeat;
 }
 .contact-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 64px; align-items: end; }
 .contact-section .eyebrow { color: #f3b18e; }
