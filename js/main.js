@@ -2,14 +2,10 @@
   const archives = {
     portfolio: {
       file: "../lists/portfolio.json?v=2",
-      dataFile: "../lists/portfolio-data.js",
-      dataKey: "portfolioArchiveData",
       contentLabel: "Project details",
     },
     engagemang: {
       file: "../lists/engagemang.json?v=2",
-      dataFile: "../lists/engagemang-data.js",
-      dataKey: "engagemangArchiveData",
       contentLabel: "Engagement details",
     },
   };
@@ -96,22 +92,12 @@
   }
 
   async function loadArchive() {
-    let data;
-    if (window.location.protocol === "file:" && window[archive.dataKey]) {
-      data = window[archive.dataKey];
-    } else {
-      try {
-        const response = await fetch(archive.file);
-        if (!response.ok) {
-          throw new Error(`Archive request failed with status ${response.status}`);
-        }
-        data = await response.json();
-      } catch (error) {
-        if (!window[archive.dataKey]) throw error;
-        data = window[archive.dataKey];
-      }
+    const response = await fetch(archive.file);
+    if (!response.ok) {
+      throw new Error(`Archive request failed with status ${response.status}`);
     }
 
+    const data = await response.json();
     if (!Array.isArray(data.records)) {
       throw new TypeError("Archive data does not contain a records array.");
     }
