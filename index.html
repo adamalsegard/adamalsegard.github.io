@@ -1,302 +1,274 @@
-<!DOCTYPE html>
-<html lang="en" class="no-js">
-
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Adam Alsegård</title>
-  <!-- Favicons -->
-  <link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="img/favicons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="img/favicons/favicon-16x16.png">
-  <link rel="manifest" href="img/favicons/site.webmanifest">
-  <link rel="mask-icon" href="img/favicons/safari-pinned-tab.svg" color="#5bbad5">
-  <meta name="msapplication-TileColor" content="#da532c">
-  <meta name="theme-color" content="#ffffff">
-
-  <meta keywords="Adam Alsegård, adaal265, MT, Legionen 2014, MTD 2016, Medieteknik, LiU, alumni">
-  <meta name="description" content="Adam Alsegård, M.Sc. in Media Technology/Computer Science and Engineering">
-
-  <!-- Bootstrap - latest compiled and minified CSS -->
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
-    integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
-
-  <!-- Font Awesome - personalized kit, latest version -->
-  <!-- However, it turned out to be much slower than CDN so updated version only -->
-  <!--<script src="https://kit.fontawesome.com/87a5646d74.js" crossorigin="anonymous"></script>-->
+  <meta name="theme-color" content="#10151a">
+  <meta name="description" content="Adam Alsegård is a senior software engineer in Sweden working across medical imaging, real-time graphics and visualization.">
+  <title>Adam Alsegård | Senior AI Babysitter</title>
+  <link rel="icon" href="img/favicons/favicon.ico">
+  <link rel="stylesheet" href="css/style.css?v=2">
   <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.2/css/all.css"
     integrity="sha384-KA6wR/X5RY4zFAHpv/CnoG2UW1uogYfdnP67Uv7eULvTveboZJg0qUpmJZb5VqzN" crossorigin="anonymous">
-  <!-- AngularJS - old, but works-->
-  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.4.7/angular.min.js"></script>
-  <!-- Include my stylesheet last so it doesn't get overwritten -->
-  <link rel="stylesheet" type="text/css" href="css/style.css">
 </head>
-
-<body ng-app="myApp">
-  <!-- Navigation panel -->
-  <nav class="navbar navbar-default navbar-fixed-top" id="bs-js-navbar-scrollspy">
-    <div class="container-fluid">
-      <div class="navbar-header">
-        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar" aria-expanded="false" aria-controls="navbar">
-            <i class="sr-only">Toggle navigation</i>
-            <i class="icon-bar"></i>
-            <i class="icon-bar"></i>
-            <i class="icon-bar"></i>
-          </button>
-        <a class="navbar-brand" href="#home">Adam Alsegård</a>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <nav class="nav shell" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Adam Alsegård, home">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span>Adam Alsegård</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#awards">Awards</a>
+        <a href="#projects">Projects</a>
+        <a href="#engagements">Engagements</a>
+        <a href="#contact">Contact</a>
       </div>
-      <div class="collapse navbar-collapse" id="myNavbar">
-        <ul class="nav navbar-nav navbar-right">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#commitments">Commitments</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+    </nav>
+  </header>
 
-  <!-- Section 1 - home -->
-  <div id="home" class="home">
-    <div class="container">
-      <!-- Section 1.5 - Jumbotron -->
-      <div class="jumbotron">
-        <div class="row">
-          <div class="col-md-3">
-            <img class="img-rounded" src="img/profile.jpg" alt="Profile picture" width="200" height="300" />
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-grid shell">
+        <div class="hero-copy">
+          <p class="eyebrow">Senior Software Engineer <span aria-hidden="true">·</span> Sweden</p>
+          <h1>I create visual things that people can enjoy or benefit from.</h1>
+          <p class="hero-lead">I'm a senior software engineer based in Kisa, Sweden. I'm currently employed by Sectra,
+            developing medical imaging software, with a background in real-time graphics and the visualization of
+            large-scale datasets. I thrive in fast-paced, high-performing environments and enjoy the ongoing AI
+            revolution in software development. My main motivation is to create software that has a direct positive
+            impact on its users, delivers a compelling visual result, and contributes to a better society.
+            <br>I also run <a href="https://grafikverkstad.se/" target="_blank" rel="noopener noreferrer">Alsegård Grafikverkstad AB</a>.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="lists/CV-2027.pdf" target="_blank" rel="noopener noreferrer">View CV</a>
+            <a class="button button-secondary" href="#experience">Explore my work</a>
           </div>
-          <div class="col-md-6">
-            <h1>Adam Alsegård</h1>
-            <h4>Software engineer with a passion for film and visualization</h4>
-          </div>
-          <div class="col-md-3">
-            <div class="icons">
-              <a href="https://github.com/adamalsegard" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fab fa-github fa-stack-1x fa-inverse"></i></span></a>
-              <a href="https://www.facebook.com/adam.alsegard" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fab fa-facebook fa-stack-1x fa-inverse"></i></span></a>
-              <a href="https://www.linkedin.com/in/adam-alsegard/" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fab fa-linkedin fa-stack-1x fa-inverse"></i></span></a>
-              <a href="https://vimeo.com/adamalsegard" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fab fa-vimeo fa-stack-1x fa-inverse"></i></span></a>
-              <a href="https://www.youtube.com/user/questisiones" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fab fa-youtube fa-stack-1x fa-inverse"></i></span></a>
-              <a href="https://instagram.com/adamalsegard/" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fab fa-instagram fa-stack-1x fa-inverse"></i></span></a>
-              <a href="mailto:adam.alsegard@gmail.com" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-envelope fa-stack-1x fa-inverse"></i></span></a>
-              <a href="lists/CV-2022.pdf" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-id-card fa-stack-1x fa-inverse"></i></span></a>
-            </div>
+          <ul class="quick-facts" aria-label="Interests">
+            <li>Graphics &amp; rendering</li>
+            <li>Film &amp; photo</li>
+            <li>Technical leadership</li>
+            <li>Medical visualization</li>
+            <li>AI exploration</li>
+          </ul>
+        </div>
+        <div class="portrait-wrap">
+          <img src="img/profile.jpg" alt="Portrait of Adam Alsegård" width="1430" height="2145" fetchpriority="high">
+          <div class="portrait-label">
+            <span>Based in Kisa</span>
+            <strong>Hybrid setup</strong>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Section 2 - about -->
-      <div id="about" class="pad-section">
-        <div class="panel panel-default">
-          <div class="panel-body">
-            <div class="row" data--350-top="opacity: 1" data-top-bottom="opacity: 1" data-anchor-target="#about h2">
-              <div class="col-sm-12">
-                <h2>About</h2>
-                <p>
-                  I'm a social software engineer currently based in London, working in the Virtual Production real-time
-                  team at Framestore. We are working on getting photoreal characters from the VFX pipeline to render in real-time
-                  in Unreal Engine for the use in feature films, tv shows, ads or any other digital media. It is very exciting being
-                  at the forefront of a part of the VFX industry that is very hyped up right now. Especially since I've been a
-                  film nerd for a very long time and have a passion for computer graphics, especially when in real-time.
-                </p><p>
-                  I got my start in the VFX industry at Double Negative in London working in the R&D Creature - Fur team.
-                  We were responsible for the hair system at DNEG and had plugins in Maya, Houdini, Clarisse & Katana.
-                  Circumstances had it that I became the main developer in the team after only 6 months which
-                  was very exciting but also quite scary at the same time. It meant that I was forced to learn a lot quickly
-                  without really having anybody to ask and became the go-to-guy for everything fur related until I quit.
-                  This was just a short overview of my recent work, for more information about my professional work, please see my
-                  <a href="https://www.linkedin.com/in/adam-alsegard/" target="_blank">LinkedIn page</a>
-                </p><p>
-                  Apart from coding I like watching films (yeah still), playing basketball, enjoying the outdoors, going to
-                  different shows or relaxing with a good book.
-                  Before starting university I spent a year in Stockholm, studying how to write, direct, shoot and edit low budget
-                  short films. So that's another thing I enjoy doing; creating short films. Something I had the chance to do a lot
-                  during my five years at Linköping University. Because I do hold a M.Sc degree in Media Technology / Computer Science
-                  and Engineering. As part of my education I spent my fourth year at the National University of Singapore as an
-                  exchange student, which was a very rewarding experience in several ways.
-                </p><p>
-                  The reason I chose the MT programme to start with was mainly down to three reasons; the possibilities to work
-                  in the film industry, with medical software and with scientific data visualizations. Right now I'm
-                  working in the VFX industry. Previously I worked at Sectra, developing radiology imaging solutions that are used
-                  daily in hospitals all around the world. Before that I did my master thesis project, which was a large-scale
-                  astrophysical visualization. The highlight of that project was when I got to showcase my implementation for
-                  about 100 astronomers in the Hayden Planetarium in NYC (see <a href="#portfolio">my projects</a> for more information).
-                </p><p>
-                  Therefore, one could argue that I've already tried out all three of my main motivations. However, I feel that
-                  I've just begun to explore all three of them and I'm still very eager to learn more within each of the three
-                  fields. So if you have any tips about cool techniques, technical papers or new opportunities, I'm all ears!
-                  <i class="fas fa-smile-wink"></i>
-                </p>
-              </div>
-            </div>
+    <section class="section" id="experience">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>From real-time graphics and VFX to medical software</h2>
+        </div>
+        <div class="experience-layout">
+          <article class="feature-card">
+            <p class="feature-date">2023 — Present</p>
+            <h3>Sectra Imaging IT</h3>
+            <p class="role">Senior Software Engineer · Linköping</p>
+            <p>I lead a specialized project developing diagnostic tools for coronary artery disease. The role combines project management, product ownership, technical leadership and hands-on development across a team of developers and testers.</p>
+            <p>Previously, I worked on cloud-ready PACS performance, image loading and rendering across remote and high-latency environments.</p>
+            <div class="tag-list" aria-label="Experience tags"><span>Leadership</span><span>PACS</span><span>Rendering</span><span>Performance</span></div>
+          </article>
+          <div class="timeline">
+            <article>
+              <p class="feature-date">2021 — 2022</p>
+              <h3>Framestore</h3>
+              <p class="role">Senior Software Developer · London</p>
+              <p>Developed Unreal Engine workflows for film productions, including automated asset ingestion, animation live-link tools, tech-vis tools, and photo-realistic human characters.</p>
+              <div class="tag-list" aria-label="Experience tags"><span>VFX</span><span>Unreal Engine</span><span>Pipeline tools</span></div>
+            </article>
+            <article>
+              <p class="feature-date">2019 — 2020</p>
+              <h3>Double Negative (DNEG)</h3>
+              <p class="role">Lead R&amp;D Software Developer · London</p>
+              <p>Accidentally became the lead developer for the Creature Hair &amp; Fur team, maintaining DNEG's hair system and building a Qt graph interface for cross-DCC workflows.</p>
+              <div class="tag-list" aria-label="Experience tags"><span>VFX</span><span>R&amp;D</span><span>Technical leadership</span></div>
+            </article>
+            <article>
+              <p class="feature-date">2018 — 2019</p>
+              <h3>Sectra Imaging IT</h3>
+              <p class="role">Software Engineer · Linköping</p>
+              <p>Worked on medical image and volume rendering, clinical tools and applications used by healthcare professionals worldwide.</p>
+              <div class="tag-list" aria-label="Experience tags"><span>Advanced clinical applications</span><span>Volume rendering</span><span>Medical imaging</span></div>
+            </article>
           </div>
         </div>
       </div>
+    </section>
 
-    </div>
-  </div>
-
-  <!-- Section 3 - Interlude 1 -->
-  <div id="sec3">
-    <div class="bcg" data-bottom="background-color:rgb(38,38,15);" data-top="background-color:rgb(38,38,38);" data-anchor-target="#sec3"></div>
-  </div>
-
-  <!-- Section 4 - Portfolio -->
-  <div id="portfolio" class="pad-section" ng-controller="portfolio">
-    <div class="container">
-      <h2 class="text-center"> Portfolio</h2>
-
-      <!-- Default Angular Portfolio-->
-      <div class="panel panel-default" ng-repeat="x in project | filter:{show:true}">
-        <div class="panel-body">
-          <div class="row text-center">
-            <div class="col-sm-8">
-              <h3>{{ x.title }}</h3>
-            </div>
-            <div class="col-sm-4">
-              <h4><span class="categories">{{ x.category }}</span></h4>
-            </div>
-          </div>
-          <div class="row text-center">
-            <div class="col-sm-8">
-              <p ng-bind-html="x.description | rawHtml"></p><br>
-              <h5>Developed skills in:</h5>
-              <p ng-bind-html="x.skills | rawHtml"></p>
-            </div>
-            <div class="col-sm-4">
-              <h4>{{ x.duration }}</h4>
-              <p ng-bind-html="x.links | rawHtml"></p>
-              <span ng-bind-html="x.video | rawHtml"></span>
-            </div>
-          </div>
+    <section class="awards-section" id="awards">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="eyebrow">Awards &amp; recognition</p>
+          <h2>Awards &amp; recognition I've received</h2>
+        </div>
+        <div class="awards-grid">
+          <article><strong>2026</strong><h3>Senior Employee</h3><p>Recognized by Sectra for my contributions and nominated by my colleagues.</p></article>
+          <article><strong>2026</strong><h3>Nova 111</h3><p>Named among Nova's 111 talents under 35, as one of ten in Software.</p></article>
+          <article><strong>2023</strong><h3>Nova of the Month</h3><p>Named Nova of the Month after my application earned an exceptionally high score.</p></article>
+          <article><strong>2018</strong><h3>CAwards</h3><p>Winner of the Technical Excellence award for a Q-learning maze-solving WebGL game.</p></article>
+          <article><strong>2017</strong><h3>Netlight Next9</h3><p>One of nine students selected for Netlight's talent and mentorship program.</p></article>
+          <article><strong>2017</strong><h3>ETiCCS</h3><p>Best UI project for an application supporting real-world cervical cancer screening in Ethiopia.</p></article>
+          <article><strong>2015</strong><h3>East Sweden Hack</h3><p>Our team's community-based smart alarm won Best Project and an IoT trip to Berlin.</p></article>
+          <article><strong>2008</strong><h3>Lions</h3><p>Each year, one girl and one boy received a scholarship for outstanding grades and good camaraderie at ninth-grade graduation. I was that boy.</p></article>
         </div>
       </div>
+    </section>
 
-      <div class="panel panel-default">
-        <div class="panel-body panel-slim">
-          <div class="row text-center">
-            <div class="col-sm-12">
-              <a href="html/portfolio.html" class="btn btn-block light-link">See more finished projects</a>
-            </div>
+    <section class="section projects-section" id="projects">
+      <div class="shell">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">Student projects</p>
+            <h2>Experiments in graphics, AI and visualization</h2>
           </div>
+          <a class="text-link" href="html/portfolio.html">View complete portfolio <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-meta">Master thesis · 2018</p>
+            <h3>Gaia in OpenSpace</h3>
+            <p>Integrated 1.7 billion Gaia DR2 stars into OpenSpace through out-of-core streaming and rendering for desktop and planetarium clusters.</p>
+            <div class="tag-list"><span>C++17</span><span>OpenGL</span><span>Astro-visualization</span></div>
+            <a href="https://liu.diva-portal.org/smash/get/diva2:1247648/FULLTEXT01.pdf" target="_blank" rel="noopener noreferrer">Read the thesis <span aria-hidden="true">↗</span></a>
+            <a href="https://www.youtube.com/watch?v=U5ZgANInwNM" target="_blank" rel="noopener noreferrer">Watch video <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card">
+            <p class="project-meta">Procedural graphics · 2018</p>
+            <h3>Procedural Atmosphere</h3>
+            <p>Built a real-time, GPU-computed atmosphere with Rayleigh/Mie scattering and an interactive procedural landscape in the browser.</p>
+            <div class="tag-list"><span>GLSL</span><span>WebGL</span><span>Atmospheric scattering</span></div>
+            <a href="ProceduralAtmosphere/index.html">Open live demo <span aria-hidden="true">↗</span></a>
+            <a href="https://www.youtube.com/watch?v=DxnBfEcwe6k" target="_blank" rel="noopener noreferrer">Watch video <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card">
+            <p class="project-meta">Maya scripting · 2017</p>
+            <h3>Shattering Wood</h3>
+            <p>Created Maya Python tools that procedurally fracture wood and other brittle materials using configurable Voronoi geometry and fibers.</p>
+            <div class="tag-list"><span>Python</span><span>Maya</span><span>Procedural VFX</span></div>
+            <a href="https://github.com/adamalsegard/ShatteringWood" target="_blank" rel="noopener noreferrer">Explore the source <span aria-hidden="true">↗</span></a>
+            <a href="https://www.youtube.com/watch?v=XCkSaiVaj4M" target="_blank" rel="noopener noreferrer">Watch video <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card">
+            <p class="project-meta">AI &amp; web · 2017</p>
+            <h3>AI-maze me</h3>
+            <p>Designed a browser maze game whose feature-based Q-learning agent can generalize across randomly generated levels and compete with players.</p>
+            <div class="tag-list"><span>JavaScript</span><span>Three.js</span><span>Q-learning</span></div>
+            <a href="AI-maze_me/index.html">Try the project <span aria-hidden="true">↗</span></a>
+            <a href="https://www.youtube.com/watch?v=prDETnR3zgk" target="_blank" rel="noopener noreferrer">Watch video <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card">
+            <p class="project-meta">Health technology · 2017</p>
+            <h3>ETiCCS application</h3>
+            <p>Built a field-ready React data-management application for cervical cancer screening in Ethiopia. My team won and ETiCCS deployed it.</p>
+            <div class="tag-list"><span>React</span><span>Health technology</span><span>Field UX</span></div>
+            <a href="lists/CS3249.pdf" target="_blank" rel="noopener noreferrer">Read the project report <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card">
+            <p class="project-meta">VR &amp; tracked multiplayer · 2016</p>
+            <h3>TowerVR</h3>
+            <p>Built a multiplayer Cardboard VR tower game with cube position tracking, synchronized player positions and real-time 60 fps play.</p>
+            <div class="tag-list"><span>Unity</span><span>Vuforia</span><span>Networked VR</span></div>
+            <a href="lists/TNM094.pdf" target="_blank" rel="noopener noreferrer">Read the thesis <span aria-hidden="true">↗</span></a>
+            <a href="https://www.youtube.com/watch?v=2eBE4bzM2sw" target="_blank" rel="noopener noreferrer">Watch video <span aria-hidden="true">↗</span></a>
+          </article>
         </div>
       </div>
+    </section>
 
-    </div>
-  </div>
-
-  <!-- Section 5 - Interlude 2 -->
-  <div id="sec5">
-    <div class="bcg" data-bottom="background-color:rgb(38,38,38);" data-top="background-color: rgb(71,31,31);" data-anchor-target="#sec5"></div>
-  </div>
-
-  <!-- Section 6 - Commitments -->
-  <div id="commitments" class="pad-section" ng-controller="commitments">
-    <div class="container">
-      <h2 class="text-center"> Commitments </h2>
-
-      <!-- Default Angular Commitments-->
-      <div class="panel panel-default" ng-repeat="x in project | filter:{show:true}">
-        <div class="panel-body">
-          <div class="row text-center">
-            <h3> {{ x.title }}</h3>
+    <section class="section engagements-section" id="engagements">
+      <div class="shell">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">Engagements</p>
+            <h2>Teaching, mentoring and community</h2>
           </div>
-          <div class="row text-center">
-            <div class="col-sm-3">
-              <h4>{{ x.duration }}</h4>
-              <p>{{ x.volunteer }}</p>
-            </div>
-            <div class="col-sm-6">
-              <p ng-bind-html="x.description | rawHtml"></p>
-            </div>
-            <div class="col-sm-3">
-              <h5>Developed skills in:</h5>
-              <p> {{ x.skills }}</p>
-              <p ng-bind-html="x.links | rawHtml"></p>
-              <span ng-bind-html="x.video | rawHtml"></span>
-            </div>
-          </div>
+          <a class="text-link" href="html/engagemang.html">View all engagements <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="engagement-grid">
+          <article><span>Mentoring · 2017</span><h3>Next9 Adept</h3>
+            <p>One of nine Swedish master's students selected for Netlight's mentorship program, combining personal coaching with career-development workshops.</p>
+            <div class="tag-list"><span>Mentorship</span><span>Communication</span></div>
+          </article>
+          <article><span>Teaching · 2017</span><h3>Teaching Assistant</h3>
+            <p>Led 16 four-hour lab sessions across introductory programming and C++ courses, supporting roughly 64 hours of student teaching.</p>
+            <div class="tag-list"><span>C++</span><span>Teaching</span></div></article>
+          <article><span>Leadership · 2015–16</span><h3>Paymaster, MTD2016</h3>
+            <p>Managed budgeting, accounting and committee recruitment for Norrköping's largest student career fair.</p>
+            <div class="tag-list"><span>Event leadership</span><span>Finance</span></div>
+          </article>
+          <article><span>Mentoring · 2015</span><h3>Form teacher</h3>
+            <p>Guided a new Media Technology cohort through six orientation sessions and served as their mentor during the transition to university.</p>
+            <div class="tag-list"><span>Coaching</span><span>Orientation</span></div>
+          </article>
+          <article><span>Teaching · 2014–15</span><h3>Mathematics tutor</h3>
+            <p>Tutored first-year students weekly in foundations, linear algebra and calculus, explaining solutions at the whiteboard.</p>
+            <div class="tag-list"><span>Mathematics</span><span>Explaining</span></div>
+          </article>
+          <article><span>Community · 2014</span><h3>Legionen</h3>
+            <p>Owned the activity plan for Linköping's student welcome weeks, combining role-play, performances and large-group coordination.</p>
+            <div class="tag-list"><span>Event planning</span><span>Performance</span></div>
+          </article>
         </div>
       </div>
+    </section>
 
-      <div class="panel panel-default">
-        <div class="panel-body panel-slim">
-          <div class="row text-center">
-            <div class="col-sm-12">
-              <a href="html/engagemang.html" class="btn btn-block light-link">See more commitments</a>
-            </div>
-          </div>
+    <section class="contact-section" id="contact">
+      <div class="shell contact-grid">
+        <div>
+          <p class="eyebrow">Get in touch</p>
+          <h2>Interested in working together or discussing an idea?</h2>
+          <p class="contact-note">For professional enquiries, you can also visit <a href="https://grafikverkstad.se/" target="_blank" rel="noopener noreferrer">Alsegård Grafikverkstad AB</a>.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:adam.alsegard@gmail.com" aria-label="Email Adam Alsegård">
+            <span class="social-icon"><i class="fas fa-envelope" aria-hidden="true"></i></span><span>Email</span>
+          </a>
+          <a href="https://www.linkedin.com/in/adam-alsegard/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <span class="social-icon"><i class="fab fa-linkedin-in" aria-hidden="true"></i></span><span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/adamalsegard" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <span class="social-icon"><i class="fab fa-github" aria-hidden="true"></i></span><span>GitHub</span>
+          </a>
+          <a href="https://www.facebook.com/adam.alsegard" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <span class="social-icon"><i class="fab fa-facebook-f" aria-hidden="true"></i></span><span>Facebook</span>
+          </a>
+          <a href="https://instagram.com/adamalsegard/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <span class="social-icon"><i class="fab fa-instagram" aria-hidden="true"></i></span><span>Instagram</span>
+          </a>
+          <a href="https://vimeo.com/adamalsegard" target="_blank" rel="noopener noreferrer" aria-label="Vimeo">
+            <span class="social-icon"><i class="fab fa-vimeo-v" aria-hidden="true"></i></span><span>Vimeo</span>
+          </a>
+          <a href="https://www.youtube.com/user/questisiones" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <span class="social-icon"><i class="fab fa-youtube" aria-hidden="true"></i></span><span>YouTube</span>
+          </a>
+          <a href="lists/CV-2027.pdf" target="_blank" rel="noopener noreferrer" aria-label="View CV">
+            <span class="social-icon"><i class="fas fa-id-card" aria-hidden="true"></i></span><span>CV</span>
+          </a>
         </div>
       </div>
+    </section>
+  </main>
 
-    </div>
-  </div>
-
-  <!-- Section 7 - Interlude 3 -->
-  <div id="sec7">
-    <div class="bcg" data-bottom="background-color:rgb(71,31,31);" data-top="background-color: rgb(13,70,128);" data-anchor-target="#sec7"></div>
-  </div>
-
-  <!-- Section 8 - Contact -->
-  <div id="contact" class="pad-section">
-    <div class="container">
-      <div class="panel panel-default">
-        <div class="panel-body">
-          <div class="row text-center">
-            <div class="col-sm-2"></div>
-            <div class="col-sm-8">
-              <h2>This was me!</h2>
-              <p>
-                The purpose of this website is to present myself, my current (and previous) work, coding projects and achievements
-                as well as some of my non-coding projects and interests. This website itself was one of my earlier projects
-                and the foundation itself haven't really been changed since 2015, so please don't judge it too harsh.
-                It was the best I could do at the time. My plan is to make a new version in a not too distant future.
-                However, it's just one of the project ideas I have so fingers crossed!
-              </p>
-            </div>
-            <div class="col-sm-2"></div>
-          </div>
-          <div class="row text-center">
-            <div class="col-sm-6">
-              <h4>Social media!</h4>
-                <a href="https://www.facebook.com/adam.alsegard" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fab fa-facebook fa-stack-1x fa-inverse"></i></span></a>
-                <a href="https://www.linkedin.com/in/adam-alsegard/" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fab fa-linkedin fa-stack-1x fa-inverse"></i></span></a>
-                <a href="https://instagram.com/adamalsegard/" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fab fa-instagram fa-stack-1x fa-inverse"></i></span></a>
-                <a href="mailto:adam.alsegard@gmail.com" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-envelope fa-stack-1x fa-inverse"></i></span></a>
-            </div>
-            <div class="col-sm-6">
-                <h4>Projects!</h4>
-                <a href="https://github.com/adamalsegard" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fab fa-github fa-stack-1x fa-inverse"></i></span></a>
-                <a href="https://vimeo.com/adamalsegard" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fab fa-vimeo fa-stack-1x fa-inverse"></i></span></a>
-                <a href="https://www.youtube.com/user/questisiones" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fab fa-youtube fa-stack-1x fa-inverse"></i></span></a>
-                <a href="lists/CV-2022.pdf" target="_blank" class="dark-link"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i><i class="fas fa-id-card fa-stack-1x fa-inverse"></i></span></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      <p class="text-right dark">Copyright &copy; Adam Alsegård 2015-2027</p>
+  <footer class="footer">
+    <div class="shell">
+      <p>&copy; <span id="year">2026</span> Adam Alsegård</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
-
-  <!-- JavaScripts -->
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-  <script type="text/javascript" src="js/skrollr.min.js"></script>
-  <script type="text/javascript">
-    if (!(/Android|iPhone|iPad|iPod|BlackBerry|Windows Phone/i).test(navigator.userAgent || navigator.vendor || window.opera)) {
-      var s = skrollr.init({ forceHeight: false });
-    }
-  </script>
-  <script type="text/javascript" src="js/main.js"></script>
-  <script>
-    window.jQuery || document.write('<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.j"><\/script>')
-  </script>
-
+  <script src="js/site.js"></script>
 </body>
 </html>
